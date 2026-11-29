@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-25T12:31:03.349736+00:00",
+  "last_updated": "2026-11-29T11:45:08.513199+00:00",
   "source_url": "https://ifcn.madeira.gov.pt/pt/atividades-de-natureza/percursos-pedestres-recomendados/percursos-pedestres-recomendados.html",
   "routes": {
     "PR1": {
@@ -145,8 +145,8 @@
     "PR9": {
       "id": "PR9",
       "name": "Levada do Caldeirão Verde",
-      "status": "open",
-      "status_text": "ABERTO/OPEN",
+      "status": "closed",
+      "status_text": "ENCERRADO/CLOSED",
       "island": "Madeira"
     },
     "PR9.1": {
