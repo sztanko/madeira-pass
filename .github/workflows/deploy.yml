@@ -15,6 +15,10 @@ on:
     workflows: ["Update Route Status"]
     types: [completed]
     branches: [main]
+  # Daily publish regardless, so the site never drifts more than a day even
+  # if the status workflow is skipped or disabled. GitHub may start it late.
+  schedule:
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
